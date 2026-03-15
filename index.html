@@ -1,0 +1,358 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>『方寸坤舆』Funicky server - 官方站点</title>
+    <style>
+        /* 全局样式 */
+        :root {
+            --primary-color: #3a3a3a;
+            --secondary-color: #f5f5f5;
+            --accent-color: #4CAF50;
+            --text-color: #333;
+            --light-text: #fff;
+            --dark-bg: #1e1e1e;
+            --card-bg: #2d2d2d;
+        }
+        
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            color: var(--text-color);
+            background-color: var(--dark-bg);
+            color: var(--light-text);
+        }
+        
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+        
+        header {
+            background-color: var(--primary-color);
+            padding: 20px 0;
+            text-align: center;
+            position: relative;
+        }
+        
+        .logo {
+            width: 100px;
+            height: 100px;
+            border-radius: 50%;
+            background-color: #fff;
+            margin: 0 auto 15px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 24px;
+            font-weight: bold;
+            color: #333;
+        }
+        
+        h1 {
+            font-size: 2rem;
+            margin-bottom: 10px;
+        }
+        
+        .subtitle {
+            font-size: 1.2rem;
+            opacity: 0.8;
+        }
+        
+        nav {
+            background-color: var(--card-bg);
+            padding: 15px0;
+             text-align: center;
+        }
+        
+        nav a {
+            color: var(--light-text);
+            text-decoration: none;
+            margin: 0 px;
+        15    font-weight: 500;
+            transition: color 0.3s;
+        }
+        
+        nav a:hover {
+            color: var(--accent-color);
+        }
+        
+        main {
+            padding: 40px 0;
+        }
+        
+        section {
+            margin-bottom: 40px;
+        }
+        
+        h2 {
+            font-size: 1.8rem;
+            margin-bottom: 20px;
+            color: var(--accent-color);
+            border-bottom: 2px solid var(--accent-color);
+            padding-bottom: 10px;
+        }
+        
+        .server-info {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 20px;
+            margin-bottom: 30px;
+        }
+        
+        .info-card {
+            background-color: var(--card-bg);
+            padding: 25px;
+            border-radius: 8px;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+        }
+        
+        .info-card h3 {
+            margin-bottom: 15px;
+            color: var(--accent-color);
+        }
+        
+        .info-item {
+            margin-bottom: 15px;
+        }
+        
+        .info-label {
+            font-weight: bold;
+            display: inline-block;
+            width: 150px;
+        }
+        
+        .version-list {
+            list-style-type: none;
+            padding-left: 0;
+        }
+        
+        .version-list li {
+            margin-bottom: 8px;
+        }
+        
+        .connection-steps {
+            background-color: var(--card-bg);
+            padding: 25px;
+            border-radius: 8px;
+            margin-top: 20px;
+        }
+        
+        .step {
+            display: flex;
+            margin-bottom: 20px;
+            align-items: flex-start;
+        }
+        
+        .step-number {
+            background-color: var(--accent-color);
+            color: white;
+            width: 30px;
+            height: 30px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: bold;
+            margin-right: 15px;
+            flex-shrink: 0;
+        }
+        
+        footer {
+            background-color: var(--primary-color);
+            padding: 30px 0;
+            text-align: center;
+            margin-top: 40px;
+        }
+        
+        .social-links {
+            display: flex;
+            justify-content: center;
+            margin-bottom: 20px;
+        }
+        
+        .social-link {
+            display: inline-block;
+            margin: 0 10px;
+            color: var(--light-text);
+            text-decoration: none;
+            padding: 8px 15px;
+            border-radius: 5px;
+            transition: background-color 0.3s;
+        }
+        
+        .social-link:hover {
+            background-color: rgba(255, 255, 255, 0.1);
+        }
+        
+        .copyright {
+            opacity: 0.7;
+            font-size: 0.9rem;
+        }
+        
+        /* 响应式设计 */
+        @media (max-width: 768px) {
+            .server-info {
+                grid-template-columns: 1fr;
+            }
+            
+            h1 {
+                font-size: 1.5rem;
+            }
+            
+            h2 {
+                font-size: 1.4rem;
+            }
+            
+            .info-label {
+                width: 120px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="container">
+            <div class="logo">方寸坤舆</div>
+            <h1>『方寸坤舆』Funicky server</h1>
+            <p class="subtitle">Minecraft 服务器 - 探索无限可能
+        </div>
+    </header>
+    
+    <nav>
+        <div class="container">
+            <a href="#home">首页</a>
+            <a href="#about">关于服务器</a>
+            <a href="#join">加入我们</a>
+            <a href="#community">社区</a>
+        </div>
+    </nav>
+    
+    <main class="container">
+        <section id="home">
+            <h2>欢迎来到『方寸坤舆』服务器</h2>
+            <div class="server-info">
+                <div class="info-card">
+                    <h3>服务器基本信息</h3>
+                    <div class="info-item">
+                        <span class="info-label">群名称:</span>
+                        『方寸坤舆』Funicky server
+                    </div>
+                    <div class="info-item">
+                        <span class="info-label">群备注:</span>
+                        方寸坤舆-mc部QQ分阁
+                    </div>
+                    <div class="info-item">
+                        <span class="info-label">群号:</span>
+                        1074483584
+                    </div>
+                    <div class="info-item">
+                        <span class="info-label">成员数:</span>
+                        124人
+                    </div>
+                </div>
+                
+                <div class="info-card">
+                    <h3>服务器版本要求</h3>
+                    <ul class="version-list">
+                        <li>基岩版支持</li>
+                        <li>Java版要求 1.21.10 及以上版本</li>
+                        <li>建议使用 Java 1.21.10 版本（优化包）</li>
+                    </ul>
+                </div>
+                
+                <div class="info-card">
+                    <h3>连接信息</h3>
+                    <div class="info-item">
+                        <span class="info-label">IPv4 地址:</span>
+                        wmdsj.icu
+                    </div>
+                    <div class="info-item">
+                        <span class="info-label">IPv6 地址:</span>
+                        v6.wmdsj.icu
+                    </div>
+                    <div class="info-item">
+                        <span class="info-label">Java 端口:</span>
+                        25565
+                    </div>
+                    <div class="info-item">
+                        <span class="info-label">基岩版 端口:</span>
+                        19132
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+        <section id="join">
+            <h2>如何加入服务器</h2>
+            <div class="connection-steps">
+                <div class="step">
+                    <div class="step-number">1</div>
+                    <div>
+                        <strong>准备客户端</strong>
+                        确保你的游戏版本符合要求：Java版需1.21.10及以上，基岩版1.21.111~26.x
+                    </div>
+                </div>
+                <div class="step">
+                    <div class="step-number">2</div>
+                    <div>
+                        <strong>选择连接方式</strong>
+                        根据你的网络环境选择：
+                        <ul>
+                            <li>有 IPv6 网络：使用地址 v6.wmdsj.icu</li>
+                            <li>仅有 IPv4 网络：使用地址 wmdsj.icu</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="step">
+                    <div class="step-number">3</div>
+                    <div>
+                        <strong>输入端口</strong>
+                        <ul>
+                            <li>Java版：端口 25565</li>
+                            <li>基岩版：端口 19132</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="step">
+                    <div class="step-number">4</div>
+                    <div>
+                        <strong>加入服务器</strong>
+                        点击“加入服务器”按钮，等待连接成功即可开始你的冒险之旅！
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+        <section id="community">
+            <h2>社区与交流</h2>
+            加入我们的 QQ 群获取最新资讯、参与社区活动，与 124 名玩家一起探索『方寸坤舆』的世界！
+            <div class="info-item">
+                <span class="info-label">群号:</span>
+                1074483584
+            </div>
+            <p style="margin-top: 20px;">群内提供优化包下载、服务器公告更新、玩家交流等服务，是获取第一手信息的绝佳渠道。
+        </section>
+    </main>
+    
+    <footer>
+        <div class="container">
+            <div class="social-links">
+                <a href="#" class="social-link">QQ群</a>
+                <a href="#" class="social-link">Discord</a>
+                <a href="#" class="social-link">论坛</a>
+            <a href="https://qun.qq.com/universal-share/share?ac=1&authKey=vHkI0AcrW%2FSP%2BTHURmOgCVfepnX5DlVwKk%2FslGJCD1qMTLA%2FP53ONsFFRqrtTMUg&busi_data=eyJncm91cENvZGUiOiIxMDc0NDgzNTg0IiwidG9rZW4iOiJ5MnJWdHljSURXVit4Q0dqNjh5ZUJWaFE2TUN4ZEdwL0JZREJTYTVNaUtqRURXTW5jVnI2cG9ycXhEalVhKythIiwidWluIjoiMzY0NTU0MTk5MSJ9&data=kK-yRa1fpZdJu5RD78SL6qeeNf5fF9m01azAIEie-meeI6i1nrLfw4ITvfCTvxbo1Wcnmw91YZakcmlS7-M_HA&svctype=4&tempid=h5_group_info">进入群聊</a>
+            </div>
+            <p class="copyright">© 2026 『方寸坤舆』Funicky server 版权
+        </div>
+    </footer>
+</body>
+</html>
